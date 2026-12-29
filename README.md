@@ -160,6 +160,15 @@ Keep the default `inline` style: its colours follow the light/dark button. Line 
 ```nix,linenos,hl_lines=2,name=flake.nix
 ````
 
+### Callouts
+
+Set `github_alerts = true` under `[markdown]`, then write:
+
+```text
+> [!NOTE]
+> Also TIP, IMPORTANT, WARNING and CAUTION.
+```
+
 ### Other options
 
 ```toml

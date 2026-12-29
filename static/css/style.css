@@ -455,6 +455,33 @@ pre {
     user-select: none;
 }
 
+/* Callouts */
+[class^="markdown-alert-"] {
+    --alert: var(--link);
+    margin: 1.25rem 0;
+    padding: 0.625rem 0.875rem;
+    border-inline-start: 0.25rem solid var(--alert);
+    color: inherit;
+    background-color: color-mix(in srgb, var(--alert) 12%, var(--bg));
+    font-style: normal;
+
+    &::before {
+        content: var(--label);
+        color: var(--alert);
+        font-weight: 700;
+    }
+
+    > p {
+        margin-block: 0.375rem 0;
+    }
+}
+
+.markdown-alert-note { --label: "Note"; }
+.markdown-alert-tip { --label: "Tip"; --alert: light-dark(#2f6f44, #8fc79a); }
+.markdown-alert-important { --label: "Important"; --alert: light-dark(#6b4fa0, #b9a3e3); }
+.markdown-alert-warning { --label: "Warning"; --alert: light-dark(#8a5a00, #e0b45c); }
+.markdown-alert-caution { --label: "Caution"; --alert: light-dark(#a8323e, #ec8f8f); }
+
 /* Theme transition, applied only while toggling */
 html.theme-transition,
 html.theme-transition body,
