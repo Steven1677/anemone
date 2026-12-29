@@ -282,6 +282,10 @@ a:focus-visible .icon {
     list-style: none;
 }
 
+.post-tags li {
+    display: block;
+}
+
 .post-tags .tag {
     display: inline-block;
     padding: 0.125rem 0.5rem;
