@@ -145,6 +145,21 @@ content/blog/post.fr.md
 
 The language selector is a single compact dropdown, shown on every multilingual site. The current language is always displayed in the header. Opening it lists the configured languages in a stable order — the default language first, then the others — labelled with each language's `language_name`. When the current page or section has a real translation in a language, the option links to that translation and carries `hreflang`. Otherwise it links to that language's generated homepage, with an accessible `title`/`aria-label` naming it as a homepage; homepage fallbacks deliberately omit `hreflang` because they are not translations of the current page. No URL is concatenated or guessed: a language whose homepage cannot be resolved by `get_section` is omitted. Set `language_name` and `language_homepage` in every translation table so the selector stays readable.
 
+### Code blocks
+
+```toml
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+data_attr_position = "pre"     # needed for filename labels
+```
+
+Keep the default `inline` style: its colours follow the light/dark button. Line numbers, highlighted lines and a filename are set per block:
+
+````text
+```nix,linenos,hl_lines=2,name=flake.nix
+````
+
 ### Other options
 
 ```toml

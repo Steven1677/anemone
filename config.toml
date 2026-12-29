@@ -19,6 +19,11 @@ render_emoji = true
 external_links_target_blank = true
 smart_punctuation = true
 
+[markdown.highlighting]
+light_theme = "github-light"
+dark_theme = "github-dark"
+data_attr_position = "pre"
+
 [slugify]
 paths = "on"
 taxonomies = "on"
