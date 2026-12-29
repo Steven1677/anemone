@@ -6,6 +6,10 @@ Browse the demo at [anemone.pages.dev](https://anemone.pages.dev/).
 
 ![Anemone Light and Dark Theme](screenshot.png)
 
+## About this fork
+
+This is a modified version of [Speyll/anemone](https://github.com/Speyll/anemone), changed since 2026-12-29 and still under GPL-3.0. It adds styled code blocks and callouts, softens inline code, and fixes list markers overlapping post tags.
+
 ## Requirements
 
 - Zola **0.23.5 or newer** (the theme uses Tera 2 components and `text_direction`).
@@ -16,7 +20,7 @@ Browse the demo at [anemone.pages.dev](https://anemone.pages.dev/).
 
    ```bash
    cd themes
-   git clone https://github.com/Speyll/anemone
+   git clone https://github.com/Steven1677/anemone
    ```
 
 2. Enable it in your `config.toml` (or `zola.toml`):
